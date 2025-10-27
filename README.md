@@ -6,7 +6,7 @@
   <img src="https://media3.giphy.com/media/3ornk57KwDXf81rjWM/giphy.gif" height="250px"  />
 </div>
 
-I'm Awais A Passionate Flutter Developer | 3 years of experience | Specialized in FinTech, E-Commerce, IoT, and HealthCare apps | Crafting seamless and user-friendly solutions | Excited about innovation and open to collaborations. 🚀 #Flutter #MobileDev #FinTech #SoftwareEngineer
+I'm Awais A Passionate Senior Flutter Developer | 4 years of experience | Specialized in FinTech, E-Commerce, IoT, and HealthCare apps | Crafting seamless and user-friendly solutions | Excited about innovation and open to collaborations. 🚀 #Flutter #MobileDev #FinTech #SoftwareEngineer
 
 Feel free to reach out..
 
