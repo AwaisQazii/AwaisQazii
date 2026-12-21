@@ -1,48 +1,96 @@
-<div align="left"><h1>
-  Hi There
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-</h1></div>
-<div id="header" align="center">
-  <img src="https://media3.giphy.com/media/3ornk57KwDXf81rjWM/giphy.gif" height="250px"  />
-</div>
+<div align="center">
 
-Senior Flutter Developer | 4 years of experience | Specialized in FinTech, E-Commerce, IoT, and HealthCare apps | Crafting seamless and user-friendly solutions | Excited about innovation and open to collaborations. 🚀 #Flutter #MobileDev #FinTech #SoftwareEngineer
+<!-- Animated Typing Header -->
+<a href="https://awaisqazii.github.io/">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Owais+Ahmed;Senior+Flutter+%26+Full-Stack+Engineer;Architecting+FinTech%2C+Enterprise+%26+AI+Products" alt="Typing SVG" />
+</a>
 
-Feel free to reach out..
+<p>
+  <strong>Senior Flutter Developer</strong> · <strong>5+ Years Experience</strong> · <strong>10+ Production Apps</strong><br/>
+  Architecting next-generation mobile, web, and AI-powered products engineered for speed and scale—from high-trust FinTech platforms and enterprise ecosystems to custom backend APIs and intelligent chatbots.
+</p>
 
-Portfolio : <a href="https://awaisqazii.github.io/"> Awais Qazi </a> 
-
-<div id="badges" align="center">
-  <a href="https://www.linkedin.com/in/awais-qazi-76469723a/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+<!-- Primary Action Badges -->
+<p>
+  <a href="https://awaisqazii.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-awaisqazii.github.io-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/awais-qazii">
+    <img src="https://img.shields.io/badge/LinkedIn-awais--qazii-131C31?style=for-the-badge&logo=linkedin&logoColor=10B981" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:awaisqazi6391@gmail.com?subject=Business%20Inquiry%20%E2%80%94%20Software%20Engineering%20%26%20Consulting">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-131C31?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email"/>
   </a>
   <a href="https://www.instagram.com/officialawais/">
-    <img src="https://img.shields.io/badge/Instagram-DD2A7B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/>
+    <img src="https://img.shields.io/badge/Instagram-officialawais-131C31?style=for-the-badge&logo=instagram&logoColor=10B981" alt="Instagram"/>
   </a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Status-Available_for_High--Impact_Projects-10B981?style=flat-square" alt="Availability"/>
+  <img src="https://komarev.com/ghpvc/?username=AwaisQazii&style=flat-square&color=10B981&label=PROFILE+VIEWS" alt="Profile Views"/>
+</p>
 
 </div>
-<div align="center"><img src="https://komarev.com/ghpvc/?username=AwaisQazii&style=flat-square&color=blue" alt="" align="center"/></div>
 
---
-### :hammer_and_wrench: Languages and Tools :
+---
+
+### What I Do
+
+- **End-to-End Mobile & Web Engineering** — Production Android, iOS & Web apps built with Flutter, Clean Architecture, and scalable state management (`GetX`, `Riverpod`, `BLoC`).
+- **Full-Stack & Custom APIs** — Secure REST APIs, database design, authentication, payment gateways, and third-party SDK integrations.
+- **AI Chatbots & Smart Assistants** — Custom LLM-powered conversational bots and intelligent assistants integrated into mobile and web products.
+- **Enterprise, FinTech & IoT Delivery** — Full lifecycle ownership from on-site client kickoff and requirements to VAPT hardening and Google Play / App Store publishing.
+
+---
+
+### Featured Production Work
+
+| Project | Domain | My Contribution | Link |
+| :--- | :---: | :--- | :---: |
+| **NRSP EasyCash** | `FinTech` | Led end-to-end mobile engineering and managed production releases across Google Play & App Store | [Google Play](https://play.google.com/store/apps/details?id=pk.com.nrspbank.superapp) |
+| **Toyota Rewards** | `Loyalty` | Owned full lifecycle from on-site client kickoff & requirements through development to deployment | [Google Play](https://play.google.com/store/apps/details?id=com.toyota.loyalty) |
+| **Paish Qadam** | `Enterprise` | Optimized HomeFeed UX, built Voucher Management, Deep Linking, Finance flows, Push Notifications & VAPT security | [Google Play](https://play.google.com/store/apps/details?id=com.ke.paish_qadam) |
+| **KE Consumption** | `Enterprise` | Owned end-to-end delivery for K-Electric employees from on-site client kickoff to production deployment | [Portfolio](https://awaisqazii.github.io/#projects) |
+| **MensaPay** | `FinTech` | Built Voucher Management and led the complete modern UI redesign across the wallet app | [Google Play](https://play.google.com/store/apps/details?id=com.mensaTechnology.mensapay) |
+
+> See all 10+ projects & case details at **[awaisqazii.github.io/#projects](https://awaisqazii.github.io/#projects)**
+
+---
+
+### Tech Stack & Tools
+
 <div align="center">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" title="Flutter" alt="Flutter" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/kotlin/kotlin-original.svg" title="Kotlin" **alt="Kotlin" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/swift/swift-original.svg" title="Swift" **alt="Swift" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" title="Firebase" alt="Firebase" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg" title="Node JS" alt="Node JS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/xcode/xcode-original.svg" title="XCode" **alt="XCode" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/androidstudio/androidstudio-original.svg" title="Android Studio" **alt="Android Studio" width="40" height="40"/>
 
-  
-  
-  
+**Mobile & Frontend**
+<br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,java,html,css,js,materialui&theme=dark" alt="Mobile and Frontend Stack" />
+
+<br/><br/>
+
+**Backend, Cloud & Tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,firebase,mysql,sqlite,git,github,androidstudio,vscode&theme=dark" alt="Backend and Tools Stack" />
+
 </div>
 
+---
+
+### GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AwaisQazii&show_icons=true&bg_color=0B111E&title_color=10B981&icon_color=10B981&text_color=94A3B8&border_color=1E2B45&hide_border=false" alt="Owais's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AwaisQazii&layout=compact&bg_color=0B111E&title_color=10B981&text_color=94A3B8&border_color=1E2B45&hide_border=false" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=AwaisQazii&background=0B111E&border=1E2B45&ring=10B981&fire=10B981&currStreakLabel=F1F5F9&sideLabels=F1F5F9&currStreakNum=F1F5F9&sideNums=F1F5F9&dates=94A3B8" alt="GitHub Streak" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Open to senior engineering roles, consulting, and high-impact freelance collaborations · <a href="mailto:awaisqazi6391@gmail.com">awaisqazi6391@gmail.com</a></sub>
+</div>
