@@ -1,85 +1,94 @@
-<sub>`KARACHI, PK · 5+ YEARS · 10+ PRODUCTION APPS`</sub>
+## Hey, I'm Owais 👋
 
-# Owais Ahmed
+**Senior Flutter & Full-Stack Engineer** based in Karachi, Pakistan.
 
-**Senior Mobile & Full-Stack Engineer** — Flutter, React Native, FinTech & Enterprise Systems
+I've spent the last 5+ years shipping production mobile apps, backend APIs, and AI-powered tools—mostly across FinTech and enterprise where security and reliability actually get tested by real users every day.
+
+A big part of what I do happens before the first line of code: sitting with teams at organizations like **Upaisa**, **LOLC**, **K-Electric**, **NRSP Bank**, and **Toyota (IMC)** to run kickoff sessions, untangle business requirements, help shape practical SOWs, and take products all the way through VAPT reviews and App Store / Google Play launches.
 
 <p>
-  <a href="https://awaisqazii.github.io/"><img src="https://img.shields.io/badge/Portfolio-awaisqazii.github.io-10B981?style=flat-square" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/awais-qazii"><img src="https://img.shields.io/badge/LinkedIn-awais--qazii-18181B?style=flat-square&logo=linkedin&logoColor=10B981" alt="LinkedIn"/></a>
-  <a href="mailto:awaisqazi6391@gmail.com?subject=Business%20Inquiry%20%E2%80%94%20Software%20Engineering%20%26%20Consulting"><img src="https://img.shields.io/badge/Email-Contact-18181B?style=flat-square&logo=gmail&logoColor=10B981" alt="Email"/></a>
-  <a href="https://www.instagram.com/officialawais/"><img src="https://img.shields.io/badge/Instagram-officialawais-18181B?style=flat-square&logo=instagram&logoColor=10B981" alt="Instagram"/></a>
+  <a href="https://awaisqazii.github.io/"><img src="https://img.shields.io/badge/Portfolio-awaisqazii.github.io-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/awais-qazii"><img src="https://img.shields.io/badge/LinkedIn-Connect-18181B?style=for-the-badge&logo=linkedin&logoColor=10B981" alt="LinkedIn"/></a>
+  <a href="mailto:awaisqazi6391@gmail.com?subject=Business%20Inquiry%20%E2%80%94%20Software%20Engineering%20%26%20Consulting"><img src="https://img.shields.io/badge/Email-Say_Hello-18181B?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email"/></a>
+  <a href="https://www.instagram.com/officialawais/"><img src="https://img.shields.io/badge/Instagram-@officialawais-18181B?style=for-the-badge&logo=instagram&logoColor=10B981" alt="Instagram"/></a>
 </p>
 
-I build security-first mobile apps, backend APIs, and LLM-powered tools—owning delivery from client discovery and SOW scoping to App Store & Google Play release.
+---
 
-```yaml
-clients:     K-Electric (KE) · NRSP Bank · Toyota (IMC) · Upaisa · LOLC
-core_focus:  SBP-compliant FinTech · Enterprise Apps · Custom APIs · AI Chatbots
-release_ops: Shorebird OTA · Fastlane · VAPT Hardening · Store Compliance
-package:     flutter_echo (pub.dev)
-```
+### Things I've Shipped
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>NRSP EasyCash</strong> &nbsp;<code>FinTech</code><br/><br/>
+      Led mobile engineering for NRSP Microfinance Bank's digital banking app—covering CNIC onboarding, Raast/IBFT transfers, bills, and SBP-compliant security through Google Play & App Store releases.<br/><br/>
+      <a href="https://play.google.com/store/apps/details?id=pk.com.nrspbank.superapp">Google Play ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Toyota Rewards</strong> &nbsp;<code>Loyalty</code><br/><br/>
+      Owned the project end to end—from on-site client kickoff and requirement workshops with Indus Motor Company through Flutter development and production launch.<br/><br/>
+      <a href="https://play.google.com/store/apps/details?id=com.toyota.loyalty">Google Play ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Paish Qadam (K-Electric)</strong> &nbsp;<code>Enterprise</code><br/><br/>
+      Speed-tuned the HomeFeed UX, built Voucher Management, Deep Linking, Finance user flows, and Push Notifications, and closed VAPT findings for production sign-off.<br/><br/>
+      <a href="https://play.google.com/store/apps/details?id=com.ke.paish_qadam">Google Play ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>MensaPay</strong> &nbsp;<code>FinTech</code><br/><br/>
+      Built Voucher Management and led a full UI overhaul across the prepaid cardholder wallet—upgrading every screen cleanly without breaking live user flows.<br/><br/>
+      <a href="https://play.google.com/store/apps/details?id=com.mensaTechnology.mensapay">Google Play ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>KE Consumption</strong> &nbsp;<code>Enterprise</code><br/><br/>
+      Owned end-to-end delivery for an internal K-Electric employee app—from on-site discovery meetings and API integration to internal rollout.<br/><br/>
+      <a href="https://awaisqazii.github.io/#projects">Case Study ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>flutter_echo</strong> &nbsp;<code>Open Source</code><br/><br/>
+      Published a lightweight cross-platform Flutter package on pub.dev for adding clean audio echo visualizers on iOS and Android.<br/><br/>
+      <a href="https://pub.dev/packages/flutter_echo">pub.dev ↗</a>
+    </td>
+  </tr>
+</table>
+
+<sub>See all 10+ projects & engineering notes on <a href="https://awaisqazii.github.io/#projects"><strong>awaisqazii.github.io/#projects</strong></a></sub>
 
 ---
 
-### `01 /` Selected Production Work
-
-| Project | Domain | Ownership & Outcome | Link |
-| :--- | :--- | :--- | :--- |
-| **NRSP EasyCash** | `FinTech` | Led end-to-end Flutter banking engineering (CNIC onboarding, Raast/IBFT, SBP controls) through Play Store & App Store launch. | [Play Store](https://play.google.com/store/apps/details?id=pk.com.nrspbank.superapp) |
-| **Toyota Rewards** | `Loyalty` | Owned full delivery from on-site kickoff and requirements workshops through architecture to public launch. | [Play Store](https://play.google.com/store/apps/details?id=com.toyota.loyalty) |
-| **Paish Qadam** | `Enterprise` | Reworked HomeFeed UX, added Voucher Management, Deep Linking, Finance roles, Push Notifications, and closed VAPT security findings. | [Play Store](https://play.google.com/store/apps/details?id=com.ke.paish_qadam) |
-| **KE Consumption** | `Enterprise` | Owned internal K-Electric employee app from on-site requirement sessions and API integration to production rollout. | [Case Study](https://awaisqazii.github.io/#projects) |
-| **MensaPay** | `FinTech` | Built Voucher Management and led the full UI overhaul across the prepaid cardholder wallet without disrupting live flows. | [Play Store](https://play.google.com/store/apps/details?id=com.mensaTechnology.mensapay) |
-
-> View all 10+ projects & full case studies → **[awaisqazii.github.io/#projects](https://awaisqazii.github.io/#projects)**
-
----
-
-### `02 /` Capabilities
-
-| Area | What I Deliver |
-| :--- | :--- |
-| **Mobile Engineering** | Flutter, Dart, React Native, GetX, Riverpod, BLoC, custom packages, offline-first SQLite sync |
-| **FinTech & APIs** | SBP-compliant flows, digital onboarding, payment gateways, REST APIs, WebViews, deep linking, LLM chatbots |
-| **Release & Security** | Shorebird OTA updates, Fastlane CI/CD pipelines, VAPT hardening, Google Play & App Store compliance |
-| **Client & Delivery** | On-site client kickoffs, business requirement sessions, SOW drafting, cost-effective scoping |
-
----
-
-### `03 /` Tech Stack
+### What I Work With
 
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,react,kotlin,swift,nodejs,firebase,mysql,sqlite,git,github,androidstudio,vscode&perline=13&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,dart,react,kotlin,swift,nodejs,firebase,mysql,sqlite,git,github,androidstudio,vscode&perline=13&theme=light" />
-    <img height="32" alt="Tech Stack" src="https://skillicons.dev/icons?i=flutter,dart,react,kotlin,swift,nodejs,firebase,mysql,sqlite,git,github,androidstudio,vscode&perline=13&theme=dark" />
+    <img height="36" alt="Tech Stack" src="https://skillicons.dev/icons?i=flutter,dart,react,kotlin,swift,nodejs,firebase,mysql,sqlite,git,github,androidstudio,vscode&perline=13&theme=dark" />
   </picture>
 </p>
 
-| Layer | Technologies |
-| :--- | :--- |
-| **Mobile & Frontend** | `Flutter` · `Dart` · `React Native` · `Kotlin` · `Swift` · `Java` · `HTML/CSS` · `JavaScript` |
-| **Backend & Data** | `Node.js` · `REST APIs` · `Firebase` · `MySQL` · `SQLite` · `LLM / Chatbot APIs` |
-| **DevOps & Tooling** | `Shorebird` · `Fastlane` · `Git` · `GitHub` · `Android Studio` · `Xcode` · `VS Code` |
+Day to day, I build with **Flutter**, **React Native**, and **Node.js / REST APIs**, and spend a lot of time on the practical parts that keep real apps healthy in production: **Shorebird** over-the-air updates, **Fastlane** release pipelines, **payment & third-party integrations**, **deep linking & WebViews**, **LLM chatbots**, **VAPT hardening**, and **Store compliance**.
 
 ---
 
-### `04 /` GitHub Activity
+### GitHub Snapshot
 
-<p>
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=AwaisQazii&show_icons=true&bg_color=111214&title_color=F4F4F5&icon_color=10B981&text_color=A1A1AA&border_color=27272A&border_radius=4" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=AwaisQazii&show_icons=true&bg_color=FAF9F6&title_color=18181B&icon_color=047857&text_color=52525B&border_color=E4E4E7&border_radius=4" />
-    <img height="155" alt="Owais Ahmed GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=AwaisQazii&show_icons=true&bg_color=111214&title_color=F4F4F5&icon_color=10B981&text_color=A1A1AA&border_color=27272A&border_radius=4" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=AwaisQazii&show_icons=true&bg_color=111214&title_color=F4F4F5&icon_color=10B981&text_color=A1A1AA&border_color=27272A&border_radius=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=AwaisQazii&show_icons=true&bg_color=FAF9F6&title_color=18181B&icon_color=047857&text_color=52525B&border_color=E4E4E7&border_radius=6" />
+    <img height="158" alt="Owais Ahmed GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=AwaisQazii&show_icons=true&bg_color=111214&title_color=F4F4F5&icon_color=10B981&text_color=A1A1AA&border_color=27272A&border_radius=6" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AwaisQazii&layout=compact&bg_color=111214&title_color=F4F4F5&text_color=A1A1AA&border_color=27272A&border_radius=4" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AwaisQazii&layout=compact&bg_color=FAF9F6&title_color=18181B&text_color=52525B&border_color=E4E4E7&border_radius=4" />
-    <img height="155" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AwaisQazii&layout=compact&bg_color=111214&title_color=F4F4F5&text_color=A1A1AA&border_color=27272A&border_radius=4" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AwaisQazii&layout=compact&bg_color=111214&title_color=F4F4F5&text_color=A1A1AA&border_color=27272A&border_radius=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AwaisQazii&layout=compact&bg_color=FAF9F6&title_color=18181B&text_color=52525B&border_color=E4E4E7&border_radius=6" />
+    <img height="158" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AwaisQazii&layout=compact&bg_color=111214&title_color=F4F4F5&text_color=A1A1AA&border_color=27272A&border_radius=6" />
   </picture>
 </p>
 
 ---
 
-<sub>Open to senior engineering roles, architecture consulting, and freelance delivery · <a href="mailto:awaisqazi6391@gmail.com">awaisqazi6391@gmail.com</a></sub>
+<sub>Always open to talking shop about mobile architecture, senior roles, or building something worthwhile together — reach me at <a href="mailto:awaisqazi6391@gmail.com">awaisqazi6391@gmail.com</a>.</sub>
