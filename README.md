@@ -1,10 +1,10 @@
 ## Hey, I'm Owais 👋
 
-**Senior Flutter & Full-Stack Engineer** based in Karachi, Pakistan.
+**Senior Mobile & Full-Stack Engineer** · Karachi, Pakistan · 5+ years shipping mobile (`Flutter · React Native · APIs`)
 
-I've spent the last 5+ years shipping production mobile apps, backend APIs, and AI-powered tools—mostly across FinTech and enterprise where security and reliability actually get tested by real users every day.
+I'm **Owais Ahmed**, a Senior Mobile & Full-Stack Engineer who works across both the technical architecture and the business side of shipping products. I focus on clear trade-offs, security, and keeping long-term maintenance manageable.
 
-A big part of what I do happens before the first line of code: sitting with teams at organizations like **Upaisa**, **LOLC**, **K-Electric**, **NRSP Bank**, and **Toyota (IMC)** to run kickoff sessions, untangle business requirements, help shape practical SOWs, and take products all the way through VAPT reviews and App Store / Google Play launches.
+Beyond writing code, I run client-side discovery, onboarding, and business requirement sessions with enterprise organizations including **Upaisa**, **LOLC**, and **K-Electric (KE)**—helping draft SOWs and scope cost-effective delivery plans. Across **Flutter** and **React Native**, I build security-first, SBP-compliant FinTech and enterprise apps covering digital onboarding, third-party and payment integrations, deep linking, WebViews, push notifications, custom packages, **Shorebird** OTA updates, **Fastlane** release pipelines, and full App Store and Google Play compliance.
 
 <p>
   <a href="https://awaisqazii.github.io/"><img src="https://img.shields.io/badge/Portfolio-awaisqazii.github.io-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
@@ -56,11 +56,11 @@ A big part of what I do happens before the first line of code: sitting with team
   </tr>
 </table>
 
-<sub>See all 10+ projects & engineering notes on <a href="https://awaisqazii.github.io/#projects"><strong>awaisqazii.github.io/#projects</strong></a></sub>
+<sub>Explore all 10+ case studies, architecture notes, and an interactive Flutter Web Zip puzzle at <a href="https://awaisqazii.github.io/"><strong>awaisqazii.github.io</strong></a></sub>
 
 ---
 
-### What I Work With
+### How I Work & What I Use
 
 <p>
   <picture>
@@ -70,7 +70,10 @@ A big part of what I do happens before the first line of code: sitting with team
   </picture>
 </p>
 
-Day to day, I build with **Flutter**, **React Native**, and **Node.js / REST APIs**, and spend a lot of time on the practical parts that keep real apps healthy in production: **Shorebird** over-the-air updates, **Fastlane** release pipelines, **payment & third-party integrations**, **deep linking & WebViews**, **LLM chatbots**, **VAPT hardening**, and **Store compliance**.
+- **Mobile & Cross-Platform** — Flutter, Dart, React Native, GetX, Riverpod, BLoC, custom packages, offline-first SQLite sync.
+- **FinTech & Enterprise Integrations** — SBP-compliant banking flows, digital CNIC onboarding, payment gateways, REST APIs, WebViews, deep linking, push notifications, and LLM chatbots.
+- **Release, OTA & Security** — Shorebird over-the-air updates, Fastlane release pipelines, VAPT hardening, Google Play & App Store compliance.
+- **Client Discovery & Delivery** — On-site client kickoffs, business requirement sessions, SOW drafting, sprint planning, cost-effective scoping, and team mentoring.
 
 ---
 
