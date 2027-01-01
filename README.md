@@ -4,7 +4,7 @@
 
 I'm **Owais Ahmed**, a Senior Mobile & Full-Stack Engineer who works across both the technical architecture and the business side of shipping products. I focus on clear trade-offs, security, and keeping long-term maintenance manageable.
 
-Beyond writing code, I run client-side discovery, onboarding, and business requirement sessions with enterprise organizations including **Upaisa**, **LOLC**, and **K-Electric (KE)**—helping draft SOWs and scope cost-effective delivery plans. Across **Flutter** and **React Native**, I build security-first, SBP-compliant FinTech and enterprise apps covering digital onboarding, third-party and payment integrations, deep linking, WebViews, push notifications, custom packages, **Shorebird** OTA updates, **Fastlane** release pipelines, and full App Store and Google Play compliance.
+Beyond writing code, I run client-side discovery, onboarding, and business requirement sessions with enterprise organizations including enterprise level FINTECH projects and **K-Electric (KE)**—helping draft SOWs and scope cost-effective delivery plans. Across **Flutter** and **React Native**, I build security-first, SBP-compliant FinTech and enterprise apps covering digital onboarding, third-party and payment integrations, deep linking, WebViews, push notifications, custom packages, **Shorebird** OTA updates, **Fastlane** release pipelines, and full App Store and Google Play compliance.
 
 <p>
   <a href="https://awaisqazii.github.io/"><img src="https://img.shields.io/badge/Portfolio-awaisqazii.github.io-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
